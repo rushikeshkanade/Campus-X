@@ -1,0 +1,6 @@
+{
+  "name": "Campus X",
+  "description": "One app for students and college — uniting verified accommodation, food, campus issue tracking, student exchange, placements, official notices, and campus community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
